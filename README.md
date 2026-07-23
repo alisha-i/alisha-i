@@ -51,19 +51,10 @@
 ## 🌟 Featured Projects
 
 ### 📈 TradeVision Pro
-A comprehensive trading and market analysis platform designed to provide valuable insights and intelligent decision support.
-
 ### 🌐 Social Networking System
-A social platform enabling users to connect, communicate, and engage through modern networking features.
-
 ### 🚀 NOVA – Mini Social Media Platform
-A lightweight social media application focused on user interaction, content sharing, and community engagement.
-
 ### 🛒 E-Commerce Website
-A complete online shopping platform with product management, user authentication, and responsive UI.
-
 ### 🎮 Brick Breaker Game
-An interactive arcade-style game developed using programming fundamentals and object-oriented concepts.
 
 ---
 
@@ -75,7 +66,7 @@ An interactive arcade-style game developed using programming fundamentals and ob
 - Software Quality Assurance
 - Requirements Engineering
 - Database Systems
-- Problem Solving
+
 
 ---
 
