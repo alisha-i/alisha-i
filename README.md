@@ -79,14 +79,6 @@ An interactive arcade-style game developed using programming fundamentals and ob
 
 ---
 
-## 📊 GitHub Stats
-
-![Alisha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=alisha-i&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alisha-i&layout=compact&theme=tokyonight)
-
----
-
 ## 🤝 Connect With Me
 
 💼 Software Engineering Student
