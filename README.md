@@ -1,118 +1,155 @@
-<!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Alisha%20Iqbal&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20AI%20%26%20Cloud&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Alisha%20Iqbal&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer&descAlignY=60&descSize=20&animation=fadeIn" width="100%" />
+</p>
+
+<h1 align="center">Hi 👋, I'm Alisha Iqbal</h1>
+<h3 align="center">Software Engineer · Full Stack Developer · AI-Powered Applications</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=620&lines=I+design%2C+build+and+ship+real+software;Full+stack+web+%E2%80%A2+Desktop+%E2%80%A2+Systems;From+Assembly+to+Kubernetes;Clean+code+%E2%80%A2+Tested+%E2%80%A2+Deployed" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/alisha-i">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=640&lines=Software+Engineer+%E2%80%A2+BS+Software+Engineering;I+build+reliable%2C+well-tested+software;Full+Stack+%E2%80%A2+AI+%E2%80%A2+Docker+%26+Kubernetes;Clean+code%2C+CI%2FCD%2C+real+products" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=alisha-i&label=Profile%20views&color=0ea5e9&style=flat-square" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/alisha-i?label=Followers&style=flat-square&color=0ea5e9" alt="followers" />
   <img src="https://img.shields.io/badge/Open%20to-Software%20Engineering%20Internships-22c55e?style=flat-square" alt="open to internships" />
 </p>
 
 ---
 
-### 👩‍💻 About me
+## 👩‍💻 About Me
 
-```python
-class AlishaIqbal:
-    role       = "Software Engineer · BS Software Engineering"
-    focus      = ["Full stack development", "AI-powered applications", "Software quality"]
-    building   = "Software that is well-designed, tested, and deployed like a real product"
-    believes   = "Good software is clean code + solid tests + reliable delivery"
-    languages  = ["Python", "Java", "C++", "JavaScript"]
-    ask_me     = ["React & Node", "FastAPI", "JavaFX", "Docker & K8s", "CI/CD", "Design patterns"]
-```
+I'm **Alisha Iqbal**, a Software Engineering student and developer who enjoys turning ideas into complete, working products. I have built across the whole stack: responsive websites, MERN applications, JavaFX desktop software, C++ systems and even a game in x86 Assembly. More recently I have been building **AI-powered services** with FastAPI, LLMs and RAG, and deploying them with **Docker, Kubernetes and CI/CD pipelines**.
 
-- 💻 I build **end-to-end software**: web apps (React, Node, FastAPI), desktop apps (JavaFX) and systems in C++.
-- 🤖 I add **AI where it helps**, e.g. a document-grounded RAG assistant and an LLM complaint-triage service.
-- 🚢 I ship like real products: **Docker, Kubernetes, GitHub Actions CI/CD**.
-- 🧪 I care about quality: **pytest, test coverage, k6 load tests, design patterns and clean architecture**.
+I care about doing things properly: clean architecture, design patterns, automated tests and software that keeps working after the demo.
+
+- 💻 **Full stack:** React, Node.js, Express, FastAPI, MongoDB, PostgreSQL, MySQL
+- 🤖 **AI:** LLM integration, retrieval-augmented generation (RAG), evaluation and guardrails
+- 🚢 **DevOps:** Docker, Kubernetes, GitHub Actions
+- 🧪 **Quality:** pytest, test coverage, load testing, design patterns
 
 ---
 
-### 📚 This semester
+## 🎓 Education
 
-> Building a strong foundation as a **Software Engineer**: design it well, build it right, test it properly.
+**Bachelor of Science in Software Engineering**
 
-| Course | What it adds to my work |
-|:--|:--|
-| 🤖 **Artificial Intelligence** | Search, ML fundamentals, LLM-based reasoning and agents |
-| 🏗️ **Software Construction & Development** | Clean architecture, design patterns, containers, Kubernetes, CI/CD (RAHBAR was built in this course) |
-| 🧪 **Software Quality Engineering** | Test strategy, coverage, load testing, evaluation gates, release quality |
-| ⚙️ **Design & Analysis of Algorithms** | Complexity, graphs, greedy/DP, and efficient retrieval and ranking |
+**Relevant coursework:** Software Quality Engineering · Software Construction & Development · Artificial Intelligence · Design & Analysis of Algorithms · Software Requirements Engineering · Database Systems · Data Structures · Object-Oriented Programming · Computer Organization & Assembly Language
 
 ---
 
-### 🚀 Featured projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🧭 [RAHBAR — RAG assistant on Kubernetes](https://github.com/alisha-i/rahbar-rag-k8s)
-University-rules assistant that answers **only from official documents**, cites the exact section, and declines when it can't find an answer.
+### 🧭 [RAHBAR](https://github.com/alisha-i/rahbar-rag-k8s)
+**AI assistant for university rules, running on Kubernetes**
 
-- Chroma vector search + Llama 3.2 (Ollama), Redis cache
-- Prompt-injection guardrail and **a trace for every answer**
-- 3-level evaluation (retrieval → full answer), **automated PASS/FAIL release gate**, drift & coverage checks
-- K8s: autoscaling API, StatefulSet, indexer Jobs, NetworkPolicies, rollout/undo
+Answers student questions **only from official university documents**, cites the exact section, and honestly declines when the answer isn't there.
 
-`Python` `FastAPI` `ChromaDB` `Ollama` `Redis` `Kubernetes` `GitHub Actions`
+- Vector search with ChromaDB + Llama 3.2, Redis caching
+- Prompt-injection guardrail and a trace for every answer
+- Automated evaluation and a PASS/FAIL release gate
+- Autoscaling on Kubernetes with CI/CD
 
-</td>
-<td width="50%" valign="top">
-
-#### 🏛️ [CivicPulse — AI complaint triage](https://github.com/alisha-i/CivicPulse)
-Smart-city system that **categorises, prioritises and routes** citizen complaints to the right department in real time.
-
-- Groq Llama-3 with a **rule-based fallback** when the LLM fails or times out
-- FastAPI + PostgreSQL (Alembic) + Redis, Streamlit UI
-- **78% test coverage**, k6 load tests, CI / CD / release workflows
-- Kubernetes HPA, ADRs and a runbook
-
-`Python` `FastAPI` `PostgreSQL` `Docker` `Kubernetes` `k6`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 📈 [TradeVision Pro — trading desktop app](https://github.com/alisha-i/TradeVision-Pro)
-TradingView-style desktop app with live simulated markets and a custom **SVG drawing engine** (Fibonacci, trend lines, ICT blocks).
-
-`Java 21` `JavaFX` `Lightweight Charts` `SQLite` `Maven`
+`Python` `FastAPI` `ChromaDB` `Ollama` `Redis` `Kubernetes`
 
 </td>
 <td width="50%" valign="top">
 
-#### 🧴 [Smart Skin Health System](https://github.com/alisha-i/Smart-Skin-Health-Analysis-Routine-Generator-System)
-Routine generator with ingredient-conflict detection, layered 3-tier design and **Strategy, Factory, Singleton and Observer** patterns.
+### 🏛️ [CivicPulse](https://github.com/alisha-i/CivicPulse)
+**AI-powered smart-city complaint triage**
 
-`Java` `JavaFX` `MySQL` `JDBC` `Design Patterns`
+Automatically categorises, prioritises and routes citizen complaints to the right municipal department in real time.
+
+- LLM triage (Groq Llama-3) with a rule-based fallback
+- FastAPI + PostgreSQL + Redis, Streamlit dashboard
+- 78% test coverage, k6 load tests, CI/CD pipelines
+- Dockerised and deployed on Kubernetes
+
+`Python` `FastAPI` `PostgreSQL` `Docker` `Kubernetes`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 🌐 [Social Networking System](https://github.com/alisha-i/Social-Networking-System)
-Graph-based social network in C++: friend graph, feed system and messaging built on **custom data structures**.
+### 💡 [Idea Validator](https://github.com/alisha-i/idea-validator)
+**AI tool for evaluating startup ideas**
 
-`C++` `Graphs` `DSA`
+Takes a product or startup idea and gives a structured analysis: target audience, market demand, competitors, risks and an overall viability score, so founders can test an idea before building it.
+
+- LLM-generated analysis in a clear report format
+- Scoring across market, feasibility and uniqueness
+- Clean, responsive web interface
+
+`React` `Node.js` `LLM API`
 
 </td>
 <td width="50%" valign="top">
 
-#### 🫀 [Heart Explorer — 3D web](https://github.com/alisha-i/XI-Pulse-Dev-Task) · 🚗 [AutoRoyal](https://github.com/alisha-i/Car-Showroom)
-Interactive 3D anatomy explorer (React Three Fiber) and a full-stack MERN car showroom with Redux and charts.
+### 🌸 [Bloom & Bliss](https://github.com/alisha-i/Bloom-n-Bliss)
+**Luxury floral boutique e-commerce website**
 
-`React 19` `Three.js` `Tailwind` `Node` `Express` `MongoDB`
+A fully responsive online flower shop with an elegant blush-and-rose-gold design.
+
+- Shop by collection and occasion (birthday, anniversary, wedding)
+- Product pages, cart, wishlist, login/signup and profile
+- Smooth animations and mobile-first layouts
+
+`HTML5` `CSS3` `Bootstrap 5` `JavaScript`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧱 [Brick Breaker](https://github.com/alisha-i/Brick-Breaker-Game)
+**Classic arcade game written in x86 Assembly (MASM)**
+
+A complete Brick Breaker game built at the lowest level, with no game engine.
+
+- Paddle control through keyboard input
+- Ball movement, wall/paddle bounce and brick collision detection
+- Score, lives and level progression
+- Direct handling of the screen, timing and game loop in Assembly
+
+`x86 Assembly` `MASM`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧴 [Smart Skin Health System](https://github.com/alisha-i/Smart-Skin-Health-Analysis-Routine-Generator-System)
+**Personalised skincare desktop application**
+
+Generates skincare routines, detects ingredient conflicts, books expert appointments and tracks progress.
+
+- Layered 3-tier architecture
+- Strategy, Factory, Singleton and Observer patterns
+
+`Java` `JavaFX` `MySQL` `JDBC`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 [Social Networking System](https://github.com/alisha-i/Social-Networking-System)
+**Graph-based social network in C++**
+
+Friend connections modelled as a graph, with a news feed and messaging system built on custom data structures.
+
+`C++` `Graphs` `Data Structures`
+
+</td>
+<td width="50%" valign="top">
+
+### 🚗 [AutoRoyal](https://github.com/alisha-i/Car-Showroom)
+**Full-stack car showroom platform**
+
+MERN application for browsing and managing cars, with Redux state management and analytics charts.
+
+`React` `Redux` `Node.js` `Express` `MongoDB`
 
 </td>
 </tr>
@@ -120,67 +157,54 @@ Interactive 3D anatomy explorer (React Three Fiber) and a full-stack MERN car sh
 
 ---
 
-### 🛠️ Tech stack
+## 🛠️ Tech Stack
 
 **Languages**
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css&theme=dark" />
+  <img src="https://img.shields.io/badge/x86%20Assembly-MASM-525252?style=for-the-badge" height="48" />
+</p>
+
+**Frontend**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,redux,tailwind,bootstrap,threejs,vite&theme=dark" />
+</p>
+
+**Backend & Databases**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mysql,mongodb,redis&theme=dark" />
 </p>
 
 **AI / ML**
 <p>
-  <img src="https://img.shields.io/badge/RAG-0ea5e9?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLMs-0ea5e9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-0284c7?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Groq%20Llama--3-F55036?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </p>
 
-**Backend, frontend & data**
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,react,threejs,tailwind,vite,postgres,mysql,mongodb,redis&theme=dark" />
-</p>
-
-**DevOps, MLOps & quality**
+**DevOps & Testing**
 <p>
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,git,linux,maven&theme=dark" />
   <br/>
   <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
-  <img src="https://img.shields.io/badge/k6%20load%20testing-7D64FF?style=for-the-badge&logo=k6&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prometheus%20metrics-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Minikube-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white" />
 </p>
 
 ---
 
-### 📊 GitHub stats
+## 🌱 Currently
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alisha-i&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alisha-i&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=alisha-i&theme=tokyonight&hide_border=true&background=0d1117" />
-</p>
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=alisha-i&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" />
-</p>
+- 🏗️ Building **BorrowBox**, a community tool-lending platform (React + Express + PostgreSQL)
+- 📐 Strengthening problem solving with graph algorithms and dynamic programming
+- 🤝 Open to **Software Engineering internships** and collaboration
 
 ---
 
-### 🌱 Currently
-
-- 🏗️ Building **BorrowBox**, a community lending platform (React + Express + PostgreSQL)
-- 📐 Practising **DAA**: graph algorithms, DP and complexity analysis
-- 🧪 Applying **SQE**: test plans, automated testing and quality gates in CI
-- 🤝 Open to **Software Engineering internships** and open-source collaboration
-
----
-
-### 🤝 Connect
+## 🤝 Connect With Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -188,12 +212,4 @@ Interactive 3D anatomy explorer (React Three Fiber) and a full-stack MERN car sh
   <a href="https://github.com/alisha-i/portfolio"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
 </p>
 
-<!-- Snake animation: needs .github/workflows/snake.yml in this repo (runs once a day) -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alisha-i/alisha-i/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/alisha-i/alisha-i/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
