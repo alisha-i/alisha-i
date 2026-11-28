@@ -196,8 +196,6 @@ MERN application for browsing and managing cars, with Redux state management and
 
 <h3 align="center"><i>"The best version of me is still under development. ✦"</i></h3>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:fdf2f8,50:f472b6,100:fdf2f8&height=2" width="100%" /></p>
-
 <h2 align="center">✧ 🤝 Connect With Me ✧</h2>
 
 <p align="center">
