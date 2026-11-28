@@ -15,7 +15,7 @@
 
 <h2 align="center">✧ 👩‍💻 About Me ✧</h2>
 
-I'm **Alisha Iqbal**, a Software Engineering student and developer who enjoys turning ideas into complete, working products. I have built across the whole stack: responsive websites, MERN applications, JavaFX desktop software, C++ systems and even a game in x86 Assembly. More recently I have been building **AI-powered services** with FastAPI, LLMs and RAG, and deploying them with **Docker, Kubernetes and CI/CD pipelines**.
+I'm **Alisha Iqbal**, a Software Engineering student and developer at FAST NUCES, Islamabad, who enjoys turning ideas into complete, working products. I have built across the whole stack: responsive websites, MERN applications, JavaFX desktop software, C++ systems and even a game in x86 Assembly. More recently I have been building **AI-powered services** with FastAPI, LLMs and RAG, and deploying them with **Docker, Kubernetes and CI/CD pipelines**.
 
 I care about doing things properly: clean architecture, design patterns, automated tests and software that keeps working after the demo.
 
