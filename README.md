@@ -1,23 +1,17 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=1800&pause=400&color=F9A8D4&center=true&vCenter=true&width=700&height=40&lines=%E2%9C%A6%20%20%CB%9A%20%20%E2%8B%86%20%20%E2%9C%A7%20%20.%20%20%CB%9A%20%20%E2%9C%A6%20%20%E2%8B%86%20%20.%20%20%E2%9C%A7%20%20%CB%9A%20%20%E2%9C%A6%20%20%E2%8B%86%20%20%E2%9C%A7%20%20.%20%20%CB%9A%20%20%E2%9C%A6;%CB%9A%20%20%E2%9C%A7%20%20.%20%20%E2%8B%86%20%20%E2%9C%A6%20%20%CB%9A%20%20.%20%20%E2%9C%A7%20%20%E2%8B%86%20%20%E2%9C%A6%20%20.%20%20%CB%9A%20%20%E2%9C%A7%20%20%E2%8B%86%20%20%E2%9C%A6%20%20.%20%20%E2%9C%A7" alt="stars" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2200&pause=600&color=C9A3B8&center=true&vCenter=true&width=600&height=28&lines=%E2%9C%A6%20%20%CB%9A%20%20%E2%8B%86%20%20%E2%9C%A7%20%20.%20%20%CB%9A%20%20%E2%9C%A6%20%20%E2%8B%86%20%20.%20%20%E2%9C%A7%20%20%CB%9A%20%20%E2%9C%A6%20%20%E2%8B%86%20%20%E2%9C%A7%20%20.%20%20%CB%9A%20%20%E2%9C%A6;%CB%9A%20%20%E2%9C%A7%20%20.%20%20%E2%8B%86%20%20%E2%9C%A6%20%20%CB%9A%20%20.%20%20%E2%9C%A7%20%20%E2%8B%86%20%20%E2%9C%A6%20%20.%20%20%CB%9A%20%20%E2%9C%A7%20%20%E2%8B%86%20%20%E2%9C%A6%20%20.%20%20%E2%9C%A7" alt="stars" />
+  <br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1428,50:2e1a3a,100:4a2346&height=170&section=header&text=Hi%20%F0%9F%91%8B%2C%20I%27m%20Alisha%20Iqbal&fontSize=46&fontColor=F5D5E5&fontAlignY=40&desc=Software%20Engineer%20%E2%80%A2%20Full%20Stack%20Developer%20%E2%80%A2%20AI-Powered%20Apps&descAlignY=64&descSize=17&animation=fadeIn" width="100%" />
+  <br/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=800&color=D9B8CC&center=true&vCenter=true&width=560&height=30&lines=I+design%2C+build+and+ship+real+software;Full+stack+web+%E2%80%A2+Desktop+%E2%80%A2+Systems;From+Assembly+to+Kubernetes;Clean+code+%E2%80%A2+Tested+%E2%80%A2+Deployed" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffe4ef,50:fbcfe8,100:f9a8d4&height=220&section=header&text=Hi%20%F0%9F%91%8B%2C%20I%27m%20Alisha%20Iqbal&fontSize=50&fontColor=831843&fontAlignY=38&desc=Software%20Engineer%20%E2%9C%A6%20Full%20Stack%20Developer%20%E2%9C%A6%20AI-Powered%20Apps&descAlignY=60&descSize=18&animation=twinkling" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=800&color=F472B6&center=true&vCenter=true&width=620&lines=I+design%2C+build+and+ship+real+software;Full+stack+web+%E2%80%A2+Desktop+%E2%80%A2+Systems;From+Assembly+to+Kubernetes;Clean+code+%E2%80%A2+Tested+%E2%80%A2+Deployed" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/%E2%9C%A6%20Open%20to-Software%20Engineering%20Roles-ec4899?style=for-the-badge&labelColor=831843" alt="open to software engineering roles" />
-</p>
-
-<p align="center">
-  <a href="https://alisha-i.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live-f472b6?style=flat-square&logo=githubpages&logoColor=white&labelColor=831843" /></a>
-  <a href="https://www.linkedin.com/in/alisha-iqbal-"><img src="https://img.shields.io/badge/LinkedIn-alisha--iqbal-f472b6?style=flat-square&logo=linkedin&logoColor=white&labelColor=831843" /></a>
-  <a href="mailto:efi.alisha@gmail.com"><img src="https://img.shields.io/badge/Email-efi.alisha%40gmail.com-f472b6?style=flat-square&logo=gmail&logoColor=white&labelColor=831843" /></a>
+  <img src="https://img.shields.io/badge/Open%20to-Software%20Engineering%20Roles-9d5c7d?style=flat-square&labelColor=2e1a3a" alt="open to software engineering roles" />
+  &nbsp;
+  <a href="https://alisha-i.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live-9d5c7d?style=flat-square&logo=githubpages&logoColor=white&labelColor=2e1a3a" /></a>
+  <a href="https://www.linkedin.com/in/alisha-iqbal-"><img src="https://img.shields.io/badge/LinkedIn-alisha--iqbal-9d5c7d?style=flat-square&logo=linkedin&logoColor=white&labelColor=2e1a3a" /></a>
+  <a href="mailto:efi.alisha@gmail.com"><img src="https://img.shields.io/badge/Email-efi.alisha%40gmail.com-9d5c7d?style=flat-square&logo=gmail&logoColor=white&labelColor=2e1a3a" /></a>
 </p>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:fdf2f8,50:f472b6,100:fdf2f8&height=2" width="100%" /></p>
