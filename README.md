@@ -8,10 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to-Software%20Engineering%20Roles-9d5c7d?style=flat-square&labelColor=2e1a3a" alt="open to software engineering roles" />
-  &nbsp;
-  <a href="https://alisha-i.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live-9d5c7d?style=flat-square&logo=githubpages&logoColor=white&labelColor=2e1a3a" /></a>
-  <a href="https://www.linkedin.com/in/alisha-iqbal-"><img src="https://img.shields.io/badge/LinkedIn-alisha--iqbal-9d5c7d?style=flat-square&logo=linkedin&logoColor=white&labelColor=2e1a3a" /></a>
-  <a href="mailto:efi.alisha@gmail.com"><img src="https://img.shields.io/badge/Email-efi.alisha%40gmail.com-9d5c7d?style=flat-square&logo=gmail&logoColor=white&labelColor=2e1a3a" /></a>
+  
 </p>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:fdf2f8,50:f472b6,100:fdf2f8&height=2" width="100%" /></p>
@@ -197,22 +194,16 @@ MERN application for browsing and managing cars, with Redux state management and
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:fdf2f8,50:f472b6,100:fdf2f8&height=2" width="100%" /></p>
 
-<h2 align="center">✧ 🌱 Currently ✧</h2>
-
-- 🏗️ Building **BorrowBox**, a full-stack community lending platform with PostgreSQL, secure APIs and complete borrow/return workflows
-- 🤖 Improving **RAHBAR** with hybrid search and re-ranking for more accurate, better-cited answers
-- 🧪 Bringing **automated testing and CI quality gates** to every project I ship
-- ☁️ Going deeper into **Kubernetes, cloud deployment and system design**
-- 💼 Open to **Software Engineering roles** — let's build something great together
+<h3 align="center"><i>"The best version of me is still under development. ✦"</i></h3>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:fdf2f8,50:f472b6,100:fdf2f8&height=2" width="100%" /></p>
 
 <h2 align="center">✧ 🤝 Connect With Me ✧</h2>
 
 <p align="center">
-  <a href="https://alisha-i.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Live-ec4899?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
+   <a href="https://alisha-i.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-ec4899?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/alisha-iqbal-"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:efi.alisha@gmail.com"><img src="https://img.shields.io/badge/Gmail-efi.alisha%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:efi.alisha@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <p align="center">
